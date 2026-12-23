@@ -26,7 +26,7 @@ const WhatsAppButton = () => {
       rel="noopener noreferrer"
       style={buttonStyle}
     >
-      <FaWhatsapp size={34} />
+      <FaWhatsapp size={28} />
     </a>
   );
 };
